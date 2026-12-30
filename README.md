@@ -1,56 +1,50 @@
-# 📊 Simple Data Report Generator
+# Simple Data Report Generator
 
-A beginner-friendly Python project that takes numerical values from the user and generates a simple data report with useful statistics.
+## 📌 Project Overview
+The Simple Data Report Generator is a Python-based project that takes numerical values from the user and generates a detailed statistical report. It performs basic mathematical calculations and provides additional information about the entered data.
 
-## ✨ Features
-
-* Enter multiple numerical values
-* Calculate the **total**
-* Calculate the **average**
-* Find the **highest value**
-* Find the **lowest value**
-* Calculate the **range**
-* Count positive and negative values
-* Count even and odd values
-* Calculate the percentage of values above average
-* Display all entered values
+## 🎯 Features
+- Accepts multiple numerical values from the user.
+- Input validation to prevent invalid entries.
+- Calculates total and average.
+- Finds the highest and lowest values.
+- Calculates the range of data.
+- Counts positive and negative values.
+- Counts even and odd integer values.
+- Counts values above the average.
+- Calculates the percentage of values above average.
 
 ## 🛠️ Technologies Used
+- Python
+- Lists
+- For Loop
+- While Loop
+- If-Else Statements
+- Try-Except
+- Built-in Functions
 
-* Python 3
+## ▶️ How to Run the Project
 
-## ▶️ How to Run
-
-1. Make sure Python is installed on your computer.
+1. Install Python on your computer.
 2. Download or clone this repository.
-3. Open the project folder in Command Prompt or VS Code.
-4. Run:
+3. Open the project folder in VS Code.
+4. Run the following command:
 
 ```bash
-python simple_data_report.py
+python data-report-generator.py
 ```
 
-## 💡 Example
+## 📊 Sample Output
 
 ```text
-==== SIMPLE DATA REPORT GENERATOR ====
-
-How many values do you want to enter? 5
-
-Enter value 1: 10
-Enter value 2: 20
-Enter value 3: 15
-Enter value 4: 8
-Enter value 5: 12
-
 ========== DATA REPORT ==========
 
-Values: [10, 20, 15, 8, 12]
-Total: 65
-Average: 13.0
-Highest: 20
-Lowest: 8
-Range: 12
+Values: [10, 20, 30, 40, 50]
+Total: 150.0
+Average: 30.0
+Highest: 50.0
+Lowest: 10.0
+Range: 40.0
 
 --- Additional Information ---
 Number of values: 5
@@ -58,20 +52,19 @@ Positive values: 5
 Negative values: 0
 Even values: 3
 Odd values: 2
-Percentage above average: 40.0%
+
+Percentage above average: 40.0 %
 ```
 
-## 📚 What I Learned
-
-* Lists in Python
-* `for` loops
-* `if-else` conditions
-* `sum()`, `max()` and `min()`
-* User input
-* Basic mathematical calculations
-* Working with numerical data
+## 📚 Learning Outcomes
+- Understanding lists and loops in Python.
+- Performing mathematical calculations.
+- Using conditional statements.
+- Handling invalid inputs using try-except.
+- Working with built-in Python functions.
 
 ## 👩‍💻 Author
-
 **Riddhi Deshmukh**
 
+## 📝 Conclusion
+This project demonstrates how Python can be used to perform basic data analysis and generate statistical reports. It improves understanding of fundamental programming concepts and input validation.
