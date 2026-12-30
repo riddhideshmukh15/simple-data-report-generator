@@ -65,6 +65,3 @@ Percentage above average: 40.0 %
 
 ## 👩‍💻 Author
 **Riddhi Deshmukh**
-
-## 📝 Conclusion
-This project demonstrates how Python can be used to perform basic data analysis and generate statistical reports. It improves understanding of fundamental programming concepts and input validation.
